@@ -1,0 +1,4 @@
+قانون ۲ لایه: بیرون با function name(list, x) کل لیست را می‌گیرم؛ داخلش با return list.filter/map/reduce(function(item) { ... }) روی تک‌تک آیتم‌ها کار می‌کنم.
+کار .filter(): فقط شرط true/false را مستقیم return می‌کند (نه { ... }).
+کار .map(): یک شیء جدید با return { ...item, ... } برمی‌گرداند.
+کار .reduce(): همیشه داخلش return دارد و آخرش مقدار اولیه , 0 می‌خواهد.
